@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.37
+- Fix: IPK file now appears as a download in Hive
+
 ## 0.4.36
 - Version bump to fix same-version install conflict on LG TV
 

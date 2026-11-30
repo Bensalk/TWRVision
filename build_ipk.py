@@ -9,9 +9,10 @@ APP_DIR = os.path.join(ROOT, 'app')
 with open(os.path.join(APP_DIR, 'appinfo.json')) as f:
     appinfo = json.load(f)
 
-APP_ID  = appinfo['id']
+APP_ID      = appinfo['id']
+APP_ID_SHORT = APP_ID.rsplit('.', 1)[-1]  # "com.bensal.twrvision" → "twrvision"
 VERSION = appinfo['version']
-OUT     = os.path.join(ROOT, f'{APP_ID}_{VERSION}_all.ipk')
+OUT     = os.path.join(ROOT, f'{APP_ID_SHORT}_{VERSION}_all.ipk')
 
 print(f'Building {APP_ID} v{VERSION} ...')
 
