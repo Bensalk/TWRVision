@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.38
+- Fix: now shows as "Download IPK" in Hive (SHA256SUMS.txt added to release)
+
 ## 0.4.37
 - Fix: IPK file now appears as a download in Hive
 
