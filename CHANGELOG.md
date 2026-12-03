@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.39
+- New: updated app icon
+
 ## 0.4.38
 - Fix: now shows as "Download IPK" in Hive (SHA256SUMS.txt added to release)
 
